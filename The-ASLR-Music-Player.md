@@ -22,9 +22,10 @@ Team members: Ali Alqatari, Sophie Baker, Lana Younes, Ranga Ravikumar
 
 ***
 
-All of us are avid enjoyers of music. We regularly find ourselves listening to hours of music every week, but we noticed that many of today's music services are either filled with ads or are employing price-gouging techniques to squeeze every penny possible from our pockets. We also felt a nostalgia towards the "basic" music players of the 90's and 2000's. As such, we decided to create a device that pays homage to the older music players, while maintaining the smooth controls of today's music players. 
+All of us are aficionados of music. We regularly find ourselves listening to hours of music every week. Still, we noticed that many of today's music services are either filled with ads or are employing price-gouging techniques to squeeze every penny possible from our pockets. We also felt a nostalgia towards the "basic" music players of the 90's and 2000's. As such, we decided to create a device that pays homage to the older music players, while maintaining the smooth controls of today's music players.
 
-Our music player, called The ASLR Music Player, utilizes an MBED microcontroller to operate many devices and components. A uSD transflash breakout has a uSD card inserted inside with the desired music. A speaker and class-D amplifier are used in conjunction to play the music stored in the uSD card, with a potentiometer connected to the amplifier that's responsible for volume control. Four push-buttons are utilized in this music player; one to play, one to pause, one to skip forward one song, and one to go backward one song. a uLCD is employed to display information such as song name and song status (play, pause, skipped).
+Our music player, The ASLR Music Player, utilizes an MBED microcontroller to operate many devices and components. A microSD TransFlash breakout has a microSD card inserted inside with the desired music. A speaker and class-D amplifier are used to play the music stored in the uSD card, with a potentiometer connected to the amplifier responsible for volume control. Four push-buttons are utilized in this music player; one to play, one to pause, one to skip forward one song, and one to go backward one song. a uLCD is employed to display information such as song name and song status (play, pause, skipped).
+
 
 
 **Parts list**
@@ -54,7 +55,7 @@ Male to male wires: https://www.sparkfun.com/products/124
 
 
 ***
-uSD adapter: pins 5 (MOSI), 6 (MISO), 7(SCK) , 8 
+uSD adapter: pins 5 (MOSI), 6 (MISO), 7(SCK), 8 
 
 uLCD: pins 9(TX) , 10(RX) , 11 (MOSI)
 
@@ -236,7 +237,7 @@ int main() {
 
 The complete repository for this project can be accessed [here](https://github.com/Alialqatari/ECE4180Project).
 
-When the MBED is started, the first song loaded in the uSD will start playing. Clicking the button connected to pin 16 will pause the music, and clicking the button on pin 15 will resume the paused music. The button connected to pin 19 will cause the MBED to go forward one song and play it, while clicking on the button connected to pin 20 will cause the current song to be replayed if 5 seconds or more have passed, or will play the previous song if less than 5 seconds elapsed. The current song name is displayed on the uLCD, along with text for when any of the four buttons are clicked. The potentiometer can be moved to control the volume output.
+When the MBED is started, the first song loaded in the uSD will start playing. Clicking the button connected to pin 16 will pause the music, and clicking the button on pin 15 will resume the paused music. The button connected to pin 19 will cause the MBED to go forward one song and play it, while clicking on the button connected to pin 20 will play the previously played song. The current song name is displayed on the uLCD, along with text for when any of the four buttons are clicked. The potentiometer can be moved to control the volume output.
 
 
 **Demos**
