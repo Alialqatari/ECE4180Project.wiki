@@ -27,14 +27,21 @@ Our music player, called The ASLR Music Player, utilizes an MBED microcontroller
 
 
 ***
-> 1x MBED LPC1768: https://www.sparkfun.com/products/9564
-> 1x uLCD-144G2: https://www.sparkfun.com/products/11377
-> 1x PCB-mount Speaker: https://www.sparkfun.com/products/11089
-> 1x TPA2005D1 Amplifier: https://www.sparkfun.com/products/11044?gad_source=1&gclid=Cj0KCQjw_qexBhCoARIsAFgBletzCd-DTxBsmo1h1GxLtg8cijEfjzBQ6wr8sYGW4LWYkVQiRIpaGLMaAsV9EALw_wcB
-> 1x Potentiometer: https://www.sparkfun.com/products/9806
-> 4x Pushbuttons: https://www.sparkfun.com/products/97
-> 4x  47-ohm Resistors: https://www.sparkfun.com/products/10969
-> Male to male wires: https://www.sparkfun.com/products/124
+1x MBED LPC1768: https://www.sparkfun.com/products/9564
+ 
+1x uLCD-144G2: https://www.sparkfun.com/products/11377
+
+1x PCB-mount Speaker: https://www.sparkfun.com/products/11089
+
+1x TPA2005D1 Amplifier: https://www.sparkfun.com/products/11044?gad_source=1&gclid=Cj0KCQjw_qexBhCoARIsAFgBletzCd-DTxBsmo1h1GxLtg8cijEfjzBQ6wr8sYGW4LWYkVQiRIpaGLMaAsV9EALw_wcB
+
+1x Potentiometer: https://www.sparkfun.com/products/9806
+
+4x Pushbuttons: https://www.sparkfun.com/products/97
+
+4x  47-ohm Resistors: https://www.sparkfun.com/products/10969
+
+Male to male wires: https://www.sparkfun.com/products/124
 
 
 
@@ -44,11 +51,17 @@ Our music player, called The ASLR Music Player, utilizes an MBED microcontroller
 
 ***
 uLCD: pins
+
 uSD adapter: pins 5, 6, 7, 8
+
 Play button: pin 15
+
 Pause button: pin 16
+
 Speaker: pin 18
+
 Forward one song button: pin 19
+
 Back one song button: pin 20
 
 
