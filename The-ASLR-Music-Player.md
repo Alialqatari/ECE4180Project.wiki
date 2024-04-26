@@ -12,7 +12,8 @@ Team members: Ali Alqatari, Sophie Baker, Lana Younes, Ranga Ravikumar
 2. Parts list
 3. Pinout guide
 4. Operation
-5. Future steps
+5. Demos
+6. Future steps
 
 
 
@@ -233,12 +234,26 @@ int main() {
 }
 ```
 
+The complete repository for this project can be accessed [here](https://github.com/Alialqatari/ECE4180Project).
 
 When the MBED is started, the first song loaded in the uSD will start playing. Clicking the button connected to pin 16 will pause the music, and clicking the button on pin 15 will resume the paused music. The button connected to pin 19 will cause the MBED to go forward one song and play it, while clicking on the button connected to pin 20 will cause the current song to be replayed if 5 seconds or more have passed, or will play the previous song if less than 5 seconds elapsed. The current song name is displayed on the uLCD, along with text for when any of the four buttons are clicked. The potentiometer can be moved to control the volume output.
 
 
-**Future steps**
+**Demos**
 
+
+***
+
+uLCD demo: [Click here](https://youtube.com/shorts/yN5hLR7IINA?feature=share)
+
+Volume demo: [Click here](https://youtube.com/shorts/IP-rbBYUOok?feature=share)
+
+Play and Pause demo: [Click here](https://youtube.com/shorts/SeGfMicN9sk?feature=share)
+
+Skip demo: [Click here](https://youtube.com/shorts/VH8cKeiRoFQ?feature=share)
+
+
+**Future steps**
 
 
 ***
