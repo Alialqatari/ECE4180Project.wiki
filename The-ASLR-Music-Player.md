@@ -50,19 +50,19 @@ Male to male wires: https://www.sparkfun.com/products/124
 
 
 ***
-uLCD: pins
+uSD adapter: pins 5 (MOSI), 6 (MISO), 7(SCK) , 8 
 
-uSD adapter: pins 5, 6, 7, 8
+uLCD: pins 9(TX) , 10(RX) , 11 (MOSI)
 
-Play button: pin 15
+Play button: pin 15 (AnalogIn)
 
-Pause button: pin 16
+Pause button: pin 16 (AnalogIn)
 
-Speaker: pin 18
+Speaker: pin 18 (AnalogOut)
 
-Forward one song button: pin 19
+Forward one song button: pin 19 (AnalogIn)
 
-Back one song button: pin 20
+Back one song button: pin 20 (AnalogIn)
 
 
 
