@@ -1,5 +1,5 @@
 Team members: Ali Alqatari, Sophie Baker, Lana Younes, Ranga Ravikumar
-![](https://drive.google.com/file/d/1COp8dUyzCKHFvEl2FDxR-ufBHK2czIxy/view?usp=sharing)
+![](https://drive.google.com/file/d/1COp8dUyzCKHFvEl2FDxR-ufBHK2czIxy/view)
 
 
 **Table of contents**
