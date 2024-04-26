@@ -1,9 +1,11 @@
 Team members: Ali Alqatari, Sophie Baker, Lana Younes, Ranga Ravikumar
 
 
-![](https://drive.google.com/file/d/1COp8dUyzCKHFvEl2FDxR-ufBHK2czIxy/view)
+![WhatsApp Image 2024-04-24 at 5 48 24 PM](https://github.com/Alialqatari/ECE4180Project/assets/101690975/5c14915d-3ad9-4cc5-b953-a485f3d499ea)
+
 
 **Table of contents**
+
 
 ***
 1. Project description
